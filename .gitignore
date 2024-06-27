@@ -1,2 +1,4 @@
 /vendor
 /conf/conf.php
+config.bat
+node_modules
